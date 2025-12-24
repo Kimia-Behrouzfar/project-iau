@@ -7,20 +7,19 @@ The purpose of this repository is to strengthen skills in **React**, **React Nat
 
 ### Web Frontend
 
-* ⚛️ **React.js** — Component-based frontend library for building interactive UIs
-* 💅 **Tailwind CSS** — Utility-first CSS framework for responsive web design
-* 🧠 **JavaScript (ES6+)** — Core language for logic and interactivity
+- ⚛️ **React.js** — Component-based frontend library for building interactive UIs
+- 💅 **Tailwind CSS** — Utility-first CSS framework for responsive web design
+- 🧠 **JavaScript (ES6+)** — Core language for logic and interactivity
 
 ### Mobile Development
 
-* 📱 **React Native** — Framework for building cross-platform mobile apps (iOS & Android)
-* 💅 **Tailwind CSS (via `tailwind-rn`)** — Utility-first styling adapted for React Native
-* 🧠 **JavaScript ** — Logic and interactivity for mobile apps
+- 📱 **React Native** — Framework for building cross-platform mobile apps (iOS & Android)
+- 💅 **Tailwind CSS (via `tailwind-rn`)** — Utility-first styling adapted for React Native
 
 ### Tools
 
-* 📦 **npm / Yarn** — Dependency management and scripts
-* 🖥️ **Expo CLI** — Simplifies development and testing of React Native apps
+- 📦 **npm / Yarn** — Dependency management and scripts
+- 🖥️ **Expo CLI** — Simplifies development and testing of React Native apps
 
 ## ⚙️ How to Run
 
@@ -51,17 +50,14 @@ expo start
 
 ## 📝 Goals
 
-* Strengthen practical skills in **React.js** for web development
-* Learn **React Native** to build cross-platform mobile apps
-* Apply **Tailwind CSS** concepts in both web and mobile environments
-* Gain experience in **real-world frontend and mobile projects**
-
+- Strengthen practical skills in **React.js** for web development
+- Learn **React Native** to build cross-platform mobile apps
+- Apply **Tailwind CSS** concepts in both web and mobile environments
+- Gain experience in **real-world frontend and mobile projects**
 
 ## 🔗 References
 
-* [React.js Official Docs](https://reactjs.org/)
-* [React Native Official Docs](https://reactnative.dev/)
-* [Tailwind CSS](https://tailwindcss.com/)
-* [Expo Documentation](https://docs.expo.dev/)
-
-
+- [React.js Official Docs](https://reactjs.org/)
+- [React Native Official Docs](https://reactnative.dev/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [Expo Documentation](https://docs.expo.dev/)
