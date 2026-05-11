@@ -1,27 +1,3 @@
-// import { View, Text, StyleSheet } from "react-native";
-// import React from "react";
-// export default function Cart() {
-//   return (
-//     <View style={styles.container}>
-//       <Text style={styles.text}>Cart Screen</Text>
-//     </View>
-//   );
-// }
-
-// const styles = StyleSheet.create({
-//   container: {
-//     flex: 1,
-//     backgroundColor: "#000",
-//     justifyContent: "center",
-//     alignItems: "center",
-//   },
-
-//   text: {
-//     color: "white",
-//     fontSize: 28,
-//   },
-// });
-////////////////
 import {
   View,
   Text,
@@ -35,9 +11,9 @@ import { useContext } from "react";
 
 import { CartContext } from "../data/CartContext";
 import React from "react";
-import { Ionicons } from "@expo/vector-icons";
+// import { Ionicons } from "@expo/vector-icons";
 
-export default function Cart() {
+const Cart = () => {
   const { cartItems, increaseQuantity, decreaseQuantity, removeItem } =
     useContext(CartContext);
 
@@ -94,7 +70,7 @@ export default function Cart() {
       ))}
     </ScrollView>
   );
-}
+};
 
 const styles = StyleSheet.create({
   container: {
@@ -203,3 +179,4 @@ const styles = StyleSheet.create({
     fontWeight: "bold",
   },
 });
+export default Cart;

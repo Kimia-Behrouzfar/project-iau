@@ -1,30 +1,7 @@
-// import { View, Text, StyleSheet } from "react-native";
-// import React from "react";
-// export default function About() {
-//   return (
-//     <View style={styles.container}>
-//       <Text style={styles.text}>About Screen</Text>
-//     </View>
-//   );
-// }
-
-// const styles = StyleSheet.create({
-//   container: {
-//     flex: 1,
-//     backgroundColor: "#000",
-//     justifyContent: "center",
-//     alignItems: "center",
-//   },
-
-//   text: {
-//     color: "white",
-//     fontSize: 28,
-//   },
-// });
-///////////////////////
 import { View, Text, StyleSheet, Image, ScrollView } from "react-native";
 import React from "react";
-export default function About() {
+
+const About = () => {
   return (
     <ScrollView style={styles.container}>
       <Text style={styles.title}>About Us</Text>
@@ -62,7 +39,7 @@ export default function About() {
       </View>
     </ScrollView>
   );
-}
+};
 
 const styles = StyleSheet.create({
   container: {
@@ -135,3 +112,4 @@ const styles = StyleSheet.create({
     marginTop: 20,
   },
 });
+export default About;

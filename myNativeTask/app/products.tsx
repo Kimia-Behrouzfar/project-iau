@@ -1,27 +1,3 @@
-// import { View, Text, StyleSheet } from "react-native";
-// import React from "react";
-// export default function Products() {
-//   return (
-//     <View style={styles.container}>
-//       <Text style={styles.text}>Products Screen</Text>
-//     </View>
-//   );
-// }
-
-// const styles = StyleSheet.create({
-//   container: {
-//     flex: 1,
-//     backgroundColor: "#000",
-//     justifyContent: "center",
-//     alignItems: "center",
-//   },
-
-//   text: {
-//     color: "white",
-//     fontSize: 28,
-//   },
-// });
-////////////////////
 import {
   View,
   Text,
@@ -38,7 +14,7 @@ import { CartContext } from "../data/CartContext";
 import products from "../data/products";
 import React from "react";
 
-export default function Products() {
+const Products = () => {
   const { addToCart } = useContext(CartContext);
 
   return (
@@ -63,7 +39,7 @@ export default function Products() {
       ))}
     </ScrollView>
   );
-}
+};
 
 const styles = StyleSheet.create({
   container: {
@@ -121,3 +97,4 @@ const styles = StyleSheet.create({
     fontWeight: "bold",
   },
 });
+export default Products;

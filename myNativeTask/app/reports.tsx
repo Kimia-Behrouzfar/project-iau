@@ -1,27 +1,3 @@
-// import { View, Text, StyleSheet } from "react-native";
-// import React from "react";
-// export default function Reports() {
-//   return (
-//     <View style={styles.container}>
-//       <Text style={styles.text}>Reports Screen</Text>
-//     </View>
-//   );
-// }
-
-// const styles = StyleSheet.create({
-//   container: {
-//     flex: 1,
-//     backgroundColor: "#000",
-//     justifyContent: "center",
-//     alignItems: "center",
-//   },
-
-//   text: {
-//     color: "white",
-//     fontSize: 28,
-//   },
-// });
-/////////////////////
 import {
   View,
   Text,
@@ -38,7 +14,7 @@ import React from "react";
 
 const screenWidth = Dimensions.get("window").width;
 
-export default function Reports() {
+const Reports = () => {
   const data = {
     labels: ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
 
@@ -119,7 +95,7 @@ export default function Reports() {
       </View>
     </ScrollView>
   );
-}
+};
 
 const styles = StyleSheet.create({
   container: {
@@ -213,3 +189,4 @@ const styles = StyleSheet.create({
     marginTop: 5,
   },
 });
+export default Reports;
