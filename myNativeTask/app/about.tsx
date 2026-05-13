@@ -82,7 +82,7 @@ const styles = StyleSheet.create({
   infoBox: {
     backgroundColor: "#1B1F2C",
     padding: 20,
-    borderRadius: 18,
+
     marginBottom: 15,
   },
 
@@ -93,10 +93,10 @@ const styles = StyleSheet.create({
 
   aboutBox: {
     backgroundColor: "#1B1F2C",
-    padding: 25,
-    borderRadius: 25,
+    padding: 15,
+
     marginTop: 25,
-    marginBottom: 50,
+    marginBottom: 80,
   },
 
   aboutTitle: {

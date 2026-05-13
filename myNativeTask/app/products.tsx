@@ -1,13 +1,14 @@
 import {
   View,
   Text,
+  TextInput,
   StyleSheet,
   Image,
   TouchableOpacity,
   ScrollView,
 } from "react-native";
 
-import { useContext } from "react";
+import { useContext, useState } from "react";
 
 import { CartContext } from "../data/CartContext";
 
@@ -16,12 +17,25 @@ import React from "react";
 
 const Products = () => {
   const { addToCart } = useContext(CartContext);
+  const [search, setSearch] = useState("");
+
+  const filteredProducts = products.filter((item) =>
+    item.name.toLowerCase().includes(search.toLowerCase()),
+  );
 
   return (
     <ScrollView style={styles.container}>
       <Text style={styles.title}>Products</Text>
 
-      {products.map((item) => (
+      <TextInput
+        value={search}
+        onChangeText={(text) => setSearch(text)}
+        placeholder="Search..."
+        placeholderTextColor="#aaa"
+        style={styles.search}
+      />
+
+      {filteredProducts.map((item) => (
         <View key={item.id} style={styles.card}>
           <Image source={{ uri: item.image }} style={styles.image} />
 
@@ -55,12 +69,18 @@ const styles = StyleSheet.create({
     fontWeight: "bold",
     marginBottom: 20,
   },
-
+  search: {
+    backgroundColor: "#1a1a1a",
+    color: "#fff",
+    borderWidth: 1,
+    padding: 10,
+    marginBottom: 15,
+  },
   card: {
     backgroundColor: "#1B1F2C",
     padding: 20,
-    borderRadius: 25,
-    marginBottom: 20,
+
+    marginBottom: 80,
   },
 
   image: {

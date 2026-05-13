@@ -7,20 +7,18 @@ import {
 } from "react-native";
 import { useRouter } from "expo-router";
 import { Ionicons } from "@expo/vector-icons";
-import ProductCard from "../components/ProductCard";
+
 import React from "react";
 
 const HomeScreen = () => {
   const router = useRouter();
   return (
     <ScrollView style={styles.container}>
-      <View style={styles.header}>
-        <Ionicons name="notifications-outline" size={28} color="white" />
-      </View>
+      <View className="pt-20 px-5 items-end">nativwind</View>
 
       <View style={styles.hero}>
-        <View style={styles.iconBox}>
-          <Ionicons name="bag-handle-outline" size={60} color="black" />
+        <View style={styles.heroIconBox}>
+          <Ionicons name="bag-handle-outline" size={60} color="white" />
         </View>
 
         <Text style={styles.title}>Your gateway to cutting-edge tech.</Text>
@@ -41,14 +39,29 @@ const HomeScreen = () => {
           </TouchableOpacity>
         </View>
       </View>
-
       <View style={styles.section}>
         <Text style={styles.sectionTitle}>Store Overview</Text>
 
         <View style={styles.cardsContainer}>
-          <ProductCard title="Total Profit" value="$1.2M" />
+          <View style={styles.infoCard}>
+            <View style={styles.cardIconBox}>
+              <Ionicons name="trending-up" size={30} color="#3B82F6" />
+            </View>
 
-          <ProductCard title="Active Orders" value="245" />
+            <Text style={styles.cardTitle}>Total Profit</Text>
+
+            <Text style={styles.cardValue}>$1.2M</Text>
+          </View>
+
+          <View style={styles.infoCard}>
+            <View style={styles.iconBox}>
+              <Ionicons name="cube-outline" size={30} color="#A855F7" />
+            </View>
+
+            <Text style={styles.cardTitle}>Active Orders</Text>
+
+            <Text style={styles.cardValue}>245</Text>
+          </View>
         </View>
       </View>
     </ScrollView>
@@ -61,11 +74,11 @@ const styles = StyleSheet.create({
     backgroundColor: "#000",
   },
 
-  header: {
-    paddingTop: 60,
-    paddingHorizontal: 20,
-    alignItems: "flex-end",
-  },
+  // header: {
+  //   paddingTop: 80,
+  //   paddingHorizontal: 20,
+  //   alignItems: "flex-end",
+  // },
 
   hero: {
     marginTop: 20,
@@ -78,13 +91,21 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
 
-  iconBox: {
+  heroIconBox: {
     width: 110,
     height: 110,
-    backgroundColor: "white",
     borderRadius: 25,
     justifyContent: "center",
     alignItems: "center",
+  },
+
+  cardIconBox: {
+    width: 60,
+    height: 60,
+    borderRadius: 20,
+    justifyContent: "center",
+    alignItems: "center",
+    marginBottom: 20,
   },
 
   title: {
@@ -144,6 +165,34 @@ const styles = StyleSheet.create({
   cardsContainer: {
     flexDirection: "row",
     justifyContent: "space-between",
+  },
+
+  infoCard: {
+    backgroundColor: "#1B1F2C",
+    width: "48%",
+    borderRadius: 25,
+    padding: 20,
+  },
+
+  iconBox: {
+    width: 60,
+    height: 60,
+    borderRadius: 20,
+    justifyContent: "center",
+    alignItems: "center",
+    marginBottom: 20,
+  },
+
+  cardTitle: {
+    color: "#aaa",
+    fontSize: 16,
+    marginBottom: 10,
+  },
+
+  cardValue: {
+    color: "white",
+    fontSize: 28,
+    fontWeight: "bold",
   },
 });
 export default HomeScreen;

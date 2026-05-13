@@ -11,7 +11,6 @@ import { useContext } from "react";
 
 import { CartContext } from "../data/CartContext";
 import React from "react";
-// import { Ionicons } from "@expo/vector-icons";
 
 const Cart = () => {
   const { cartItems, increaseQuantity, decreaseQuantity, removeItem } =
@@ -19,12 +18,12 @@ const Cart = () => {
 
   const subtotal = cartItems.reduce(
     (total: number, item: any) => total + item.price * item.quantity,
-    0
+    0,
   );
 
   return (
     <ScrollView style={styles.container}>
-      <Text style={styles.title}>Cart</Text>
+      <Text style={styles.title}>Shopping Bag</Text>
 
       <View style={styles.totalBox}>
         <Text style={styles.totalText}>Total:</Text>
@@ -90,7 +89,7 @@ const styles = StyleSheet.create({
   totalBox: {
     backgroundColor: "#041B45",
     padding: 25,
-    borderRadius: 25,
+
     marginBottom: 20,
   },
 
@@ -110,7 +109,7 @@ const styles = StyleSheet.create({
   card: {
     backgroundColor: "#1B1F2C",
     padding: 15,
-    borderRadius: 25,
+
     marginBottom: 20,
     flexDirection: "row",
   },
@@ -149,7 +148,7 @@ const styles = StyleSheet.create({
     backgroundColor: "#3B82F6",
     width: 40,
     height: 40,
-    borderRadius: 10,
+    borderRadius: 18,
     justifyContent: "center",
     alignItems: "center",
   },
@@ -170,7 +169,7 @@ const styles = StyleSheet.create({
     marginTop: 15,
     backgroundColor: "#DC2626",
     padding: 10,
-    borderRadius: 12,
+    borderRadius: 20,
     alignItems: "center",
   },
 

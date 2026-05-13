@@ -44,7 +44,7 @@ const Reports = () => {
 
             decimalPlaces: 0,
 
-            color: (opacity = 1) => "rgba(59,130,246,${opacity})",
+            color: (opacity = 1) => `rgba(59,130,246,${opacity})`,
 
             labelColor: () => "#fff",
 
@@ -78,20 +78,19 @@ const Reports = () => {
 
       <View style={styles.card}>
         <Text style={styles.cardTitle}>Top Performing Products</Text>
-
-        {products.map((item) => (
-          <View key={item.id} style={styles.productRow}>
-            <Image source={{ uri: item.image }} style={styles.productImage} />
-
-            <View>
-              <Text style={styles.productName}>{item.name}</Text>
-
-              <Text style={styles.productPrice}>€{item.price}</Text>
-
-              <Text style={styles.units}>{item.sold} units</Text>
+        {products
+          .sort((a, b) => b.sold - a.sold)
+          .slice(0, 3)
+          .map((item) => (
+            <View key={item.id} style={styles.productRow}>
+              <Image source={{ uri: item.image }} style={styles.productImage} />
+              <View>
+                <Text style={styles.productName}>{item.name}</Text>
+                <Text style={styles.productPrice}>€{item.price}</Text>
+                <Text style={styles.units}>{item.sold} units</Text>
+              </View>
             </View>
-          </View>
-        ))}
+          ))}
       </View>
     </ScrollView>
   );
@@ -115,7 +114,6 @@ const styles = StyleSheet.create({
   chartBox: {
     backgroundColor: "#1B1F2C",
     padding: 20,
-    borderRadius: 30,
   },
 
   chartTitle: {
@@ -127,8 +125,9 @@ const styles = StyleSheet.create({
   card: {
     backgroundColor: "#1B1F2C",
     padding: 25,
-    borderRadius: 25,
-    marginTop: 20,
+
+    marginTop: 10,
+    marginBottom: 35,
   },
 
   cardTitle: {

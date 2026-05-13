@@ -4,7 +4,6 @@ export const CartContext = createContext<any>(null);
 
 const CartProvider = ({ children }: any) => {
   const [cartItems, setCartItems] = useState<any[]>([]);
-  //   const totalItems = cartItems.length;
 
   const addToCart = (product: any) => {
     const existing = cartItems.find((item) => item.id === product.id);
@@ -31,8 +30,8 @@ const CartProvider = ({ children }: any) => {
               ...item,
               quantity: item.quantity + 1,
             }
-          : item
-      )
+          : item,
+      ),
     );
   };
 
@@ -45,15 +44,16 @@ const CartProvider = ({ children }: any) => {
                 ...item,
                 quantity: item.quantity - 1,
               }
-            : item
+            : item,
         )
-        .filter((item) => item.quantity > 0)
+        .filter((item) => item.quantity > 0),
     );
   };
 
   const removeItem = (id: number) => {
     setCartItems(cartItems.filter((item) => item.id !== id));
   };
+  const totalItems = cartItems.reduce((sum, item) => sum + item.quantity, 0);
 
   return (
     <CartContext.Provider
@@ -63,7 +63,7 @@ const CartProvider = ({ children }: any) => {
         increaseQuantity,
         decreaseQuantity,
         removeItem,
-        // totalItems,
+        totalItems,
       }}
     >
       {children}

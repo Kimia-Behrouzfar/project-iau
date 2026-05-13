@@ -25,6 +25,40 @@ const products = [
     image:
       "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=800",
   },
+
+  {
+    id: 4,
+    name: "Xiaomi 14",
+    price: 1100000,
+    sold: 850,
+    image:
+      "https://images.unsplash.com/photo-1605236453806-6ff36851218e?q=80&w=800",
+  },
+
+  {
+    id: 5,
+    name: "Xiaomi 14",
+    price: 1100000,
+    sold: 950,
+    image:
+      "https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=800&q=80",
+  },
+  {
+    id: 6,
+    name: "Xiaomi Redmi Note 13",
+    price: 600000,
+    sold: 1400,
+    image:
+      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
+  },
+  {
+    id: 7,
+    name: "OnePlus 12",
+    price: 1400000,
+    sold: 1000,
+    image:
+      "https://images.unsplash.com/photo-1610792516307-ea5acd9c3b00?auto=format&fit=crop&w=800&q=80",
+  },
 ];
 
 export default products;
