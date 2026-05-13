@@ -14,7 +14,7 @@ const HomeScreen = () => {
   const router = useRouter();
   return (
     <ScrollView style={styles.container}>
-      <View className="pt-20 px-5 items-end">nativwind</View>
+      <View style={styles.header}></View>
 
       <View style={styles.hero}>
         <View style={styles.heroIconBox}>
@@ -74,11 +74,11 @@ const styles = StyleSheet.create({
     backgroundColor: "#000",
   },
 
-  // header: {
-  //   paddingTop: 80,
-  //   paddingHorizontal: 20,
-  //   alignItems: "flex-end",
-  // },
+  header: {
+    paddingTop: 80,
+    paddingHorizontal: 20,
+    alignItems: "flex-end",
+  },
 
   hero: {
     marginTop: 20,
