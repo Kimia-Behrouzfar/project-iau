@@ -84,6 +84,7 @@ const Reports = () => {
           .map((item) => (
             <View key={item.id} style={styles.productRow}>
               <Image source={{ uri: item.image }} style={styles.productImage} />
+
               <View>
                 <Text style={styles.productName}>{item.name}</Text>
                 <Text style={styles.productPrice}>€{item.price}</Text>

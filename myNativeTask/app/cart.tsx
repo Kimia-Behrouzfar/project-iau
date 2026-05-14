@@ -6,11 +6,10 @@ import {
   TouchableOpacity,
   ScrollView,
 } from "react-native";
-
+import React from "react";
 import { useContext } from "react";
 
-import { CartContext } from "../data/CartContext";
-import React from "react";
+import { CartContext } from "../components/CartContext";
 
 const Cart = () => {
   const { cartItems, increaseQuantity, decreaseQuantity, removeItem } =

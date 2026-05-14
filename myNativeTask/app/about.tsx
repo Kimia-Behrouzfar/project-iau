@@ -5,7 +5,6 @@ const About = () => {
   return (
     <ScrollView style={styles.container}>
       <Text style={styles.title}>About Us</Text>
-
       <Image
         source={{
           uri: "https://randomuser.me/api/portraits/men/32.jpg",

@@ -10,7 +10,7 @@ import {
 
 import { useContext, useState } from "react";
 
-import { CartContext } from "../data/CartContext";
+import { CartContext } from "../components/CartContext";
 
 import products from "../data/products";
 import React from "react";

@@ -4,7 +4,7 @@ import { Ionicons } from "@expo/vector-icons";
 import React, { useContext } from "react";
 import { View, Text } from "react-native";
 
-import { CartContext } from "../data/CartContext";
+import { CartContext } from "./CartContext";
 
 const TabsLayout = () => {
   const { totalItems } = useContext(CartContext);
@@ -24,7 +24,7 @@ const TabsLayout = () => {
       }}
     >
       <Tabs.Screen
-        name="home"
+        name="index"
         options={{
           title: "Home",
 
