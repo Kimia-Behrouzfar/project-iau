@@ -1,59 +1,64 @@
 # 🎓 Project IAU — Frontend & Mobile Practice
 
 This repository contains a collection of **frontend practice exercises**, small projects, and **mobile development experiments** developed during the current semester at **Azad University**.
-The purpose of this repository is to strengthen skills in **React**, **React Native**, **JavaScript**, and **Tailwind CSS**, while practicing real-world development for both **web and mobile platforms**.
+The purpose of this repository is to strengthen skills in **React**, **React Native**, **JavaScript**,**TypeScript** and **Tailwind CSS**, while practicing real-world development for both **web and mobile platforms**.
 
 ## 🚀 Technologies Used
 
-### Web Frontend
+🌐 Web Frontend
 
-- ⚛️ **React.js** — Component-based frontend library for building interactive UIs
-- 💅 **Tailwind CSS** — Utility-first CSS framework for responsive web design
-- 🧠 **JavaScript (ES6+)** — Core language for logic and interactivity
+⚛️ **React.js** — Component-based library for building interactive UIs
 
-### Mobile Development
+🎨 **Tailwind CSS** — Utility-first CSS framework for responsive design
 
-- 📱 **React Native** — Framework for building cross-platform mobile apps (iOS & Android)
-- 💅 **Tailwind CSS (via `tailwind-rn`)** — Utility-first styling adapted for React Native
+🧠 **JavaScript (ES6+)** — Core programming language for logic and interactivity
 
-### Tools
+📱 Mobile Development
 
-- 📦 **npm / Yarn** — Dependency management and scripts
-- 🖥️ **Expo CLI** — Simplifies development and testing of React Native apps
+⚛️ **React Native** — Framework for building cross-platform mobile apps (iOS & Android)
+
+🟦 **TypeScript** — Strongly typed language used for safer and more scalable mobile development
+
+🧭 **Expo** — Toolchain for simplifying React Native development and testing
+
+## ⛏️ Tools
+
+📦 npm / Yarn — Package management
+
+🖥️ Expo CLI — Development server and mobile app testing
+
+💻 VS Code — Code editor
 
 ## ⚙️ How to Run
 
-### Web (React + Tailwind)
+🌐 Web (React + Tailwind)
 
-```bash
 # Install dependencies
+
 npm install
 
-# Start the development server
+# Start development server
+
 npm run dev
-```
 
-### Mobile (React Native with Expo)
+📱 Mobile (React Native with Expo)
 
-```bash
-# Install Expo CLI globally (if not already installed)
-npm install -g expo-cli
+# Install dependencies
 
-# Install project dependencies
 npm install
 
-# Start the Expo development server
-expo start
-```
+# Start Expo development server
 
-> You can then run the mobile app on a simulator/emulator or your physical device via the **Expo Go** app.
+npx expo start
+
+Then scan the **QR code** using the **Expo Go** app on your phone or run it on an emulator.
 
 ## 📝 Goals
 
 - Strengthen practical skills in **React.js** for web development
 - Learn **React Native** to build cross-platform mobile apps
-- Apply **Tailwind CSS** concepts in both web and mobile environments
-- Gain experience in **real-world frontend and mobile projects**
+- Build real-world **UI components** and mobile screens
+- Gain hands-on experience in **frontend and mobile workflows**
 
 ## 🔗 References
 
